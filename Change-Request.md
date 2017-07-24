@@ -1,4 +1,4 @@
-# Change Request to the Ruleset
+# Request a Change to the Ruleset
 
 If you want to suggest a change to the ruleset, create a Pull Request doing the following things
  - [ ] Name the branch the rule you are looking to change
