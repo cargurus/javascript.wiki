@@ -1,1 +1,1 @@
-Welcome to the javascript wiki!
+[I want sugest changing or adding a rule](https://github.com/cargurus/javascript/wiki/Change-Request)
